@@ -30,4 +30,4 @@ ht-degree: 0%
 
 Los seminarios web a petición capturan y refinan los posibles clientes que se registraron en el evento y que no asistieron, pero que desean obtener información relacionada con el evento observando la grabación.
 
->[!VIDEO](https://video.tv.adobe.com/v/3436552/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3506201/?captions=spa&learn=on)
